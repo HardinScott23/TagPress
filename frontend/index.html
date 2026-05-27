@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TagPress — статьи с тегами</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <p class="label">Учебный проект</p>
+      <h1>TagPress</h1>
+      <p>Мини-сайт для публикации статей, поиска материалов и фильтрации по тегам.</p>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="panel">
+      <h2>Фильтр и поиск</h2>
+      <div class="filters">
+        <input id="searchInput" type="search" placeholder="Поиск по статьям..." />
+        <select id="tagSelect">
+          <option value="">Все теги</option>
+        </select>
+        <select id="orderingSelect">
+          <option value="-created_at">Сначала новые</option>
+          <option value="created_at">Сначала старые</option>
+          <option value="title">По названию А-Я</option>
+          <option value="-title">По названию Я-А</option>
+        </select>
+        <button id="applyFilters">Показать</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Добавить статью</h2>
+      <form id="articleForm" class="form">
+        <input id="titleInput" type="text" placeholder="Заголовок" required minlength="5" />
+        <input id="summaryInput" type="text" placeholder="Краткое описание" />
+        <input id="authorInput" type="text" placeholder="Автор" value="Студент" />
+        <textarea id="contentInput" placeholder="Текст статьи, минимум 20 символов" required minlength="20"></textarea>
+        <input id="tagsInput" type="text" placeholder="Теги через запятую: Python, Django" />
+        <button type="submit">Сохранить статью</button>
+      </form>
+      <p id="formMessage" class="message"></p>
+    </section>
+
+    <section class="panel wide">
+      <div class="section-title">
+        <h2>Статьи</h2>
+        <span id="counter"></span>
+      </div>
+      <div id="articlesList" class="articles"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

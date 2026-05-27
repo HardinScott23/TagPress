@@ -1,0 +1,162 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f5f9;
+  color: #1d2433;
+}
+
+.hero {
+  padding: 42px 8vw;
+  background: linear-gradient(120deg, #233876, #4f6bdc);
+  color: white;
+}
+
+.hero h1 {
+  margin: 6px 0 10px;
+  font-size: 44px;
+}
+
+.label {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  opacity: 0.8;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  padding: 24px 8vw 48px;
+}
+
+.panel {
+  background: white;
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: 0 10px 30px rgba(29, 36, 51, 0.08);
+}
+
+.wide {
+  grid-column: 1 / -1;
+}
+
+.filters,
+.form {
+  display: grid;
+  gap: 12px;
+}
+
+input,
+select,
+textarea,
+button {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid #d8deea;
+  font-size: 15px;
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: #314bc5;
+  color: white;
+  font-weight: 700;
+}
+
+button:hover {
+  background: #243999;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.articles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  border: 1px solid #e3e7f0;
+  border-radius: 16px;
+  padding: 18px;
+  background: #fbfcff;
+}
+
+.card h3 {
+  margin: 0 0 8px;
+}
+
+.meta {
+  color: #687386;
+  font-size: 14px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.tag {
+  padding: 5px 9px;
+  border-radius: 999px;
+  background: #e9edff;
+  color: #314bc5;
+  font-size: 13px;
+}
+
+.card-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.card-actions button {
+  padding: 9px 11px;
+}
+
+.secondary {
+  background: #eef1f8;
+  color: #1d2433;
+}
+
+.secondary:hover {
+  background: #dde3f0;
+}
+
+.danger {
+  background: #d93636;
+}
+
+.danger:hover {
+  background: #b72828;
+}
+
+.message {
+  min-height: 20px;
+  color: #314bc5;
+}
+
+@media (max-width: 850px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
